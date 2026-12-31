@@ -1,0 +1,3 @@
+English→Estonian translation model (Firefox Translations) by Mozilla.
+Licensed under the Mozilla Public License 2.0: https://mozilla.org/MPL/2.0/
+Source: https://github.com/mozilla/firefox-translations-models (files from Firefox Remote Settings)
